@@ -1,0 +1,37 @@
+{
+  "name": "sfr",
+  "version": "1.0.0",
+  "description": "Read-only Salesforce CLI — query, explore, and inspect your org without risk of modification. OAuth built-in.",
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/cli.js",
+  "bin": {
+    "sfr": "./dist/cli.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc && chmod 755 dist/cli.js",
+    "dev": "tsx src/cli.ts"
+  },
+  "dependencies": {
+    "commander": "^13.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.0.0",
+    "typescript": "^5.6.0"
+  },
+  "keywords": [
+    "salesforce",
+    "cli",
+    "soql",
+    "crm",
+    "read-only",
+    "oauth"
+  ],
+  "engines": {
+    "node": ">=18"
+  }
+}
